@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="viewer.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="39" Y="21"/>
+        <UsageCount Value="27"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit1.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="principal_form"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="Unit1"/>
+        <TopLine Value="29"/>
+        <CursorPos X="30" Y="44"/>
+        <UsageCount Value="27"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="classes/visualizador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Visualizador"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="98"/>
+        <CursorPos X="38" Y="117"/>
+        <UsageCount Value="26"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="classes/functionsutils.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="FunctionsUtils"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="13"/>
+        <UsageCount Value="26"/>
+      </Unit>
+      <Unit>
+        <Filename Value="classes/unit2.pas"/>
+        <UnitName Value="Unit2"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="9"/>
+        <UsageCount Value="20"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/lcl.pas"/>
+        <UnitName Value="LCL"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="3" Y="11"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/customdrawn/customdrawnwinapi_x11.inc"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="718"/>
+        <CursorPos Y="733"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/win32/win32debug.pp"/>
+        <UnitName Value="Win32Debug"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="12"/>
+        <CursorPos X="3" Y="28"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/carbon/carbonbars.pp"/>
+        <UnitName Value="CarbonBars"/>
+        <EditorIndex Value="3"/>
+        <CursorPos X="2" Y="16"/>
+        <UsageCount Value="10"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="8">
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="46" Column="38" TopLine="32"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="44" Column="30" TopLine="29"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/lcl.pas"/>
+        <Caret Line="11" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="unit1.pas"/>
+        <Caret Line="44" Column="30" TopLine="29"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/lcl.pas"/>
+        <Caret Line="11" Column="3"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/customdrawn/customdrawnwinapi_x11.inc"/>
+        <Caret Line="733" TopLine="718"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/win32/win32debug.pp"/>
+        <Caret Line="28" Column="3" TopLine="12"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/customdrawn/customdrawnwinapi_x11.inc"/>
+        <Caret Line="733" TopLine="718"/>
+      </Position>
+      <Position>
+        <Filename Value="/usr/lib64/lazarus/lcl/interfaces/carbon/carbonbars.pp"/>
+        <Caret Line="16" Column="2"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

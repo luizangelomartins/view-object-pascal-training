@@ -1,0 +1,6 @@
+find . -type f \( \
+  -name "*.o" -o \
+  -name "*.ppu" -o \
+  -name "*.or" -o \
+  -name "*.compiled" \
+\) -delete
