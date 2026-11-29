@@ -4,6 +4,12 @@
 
 Aplicação desktop desenvolvida em Object Pascal com Lazarus e Free Pascal, voltada à visualização de múltiplas imagens em janelas independentes.
 
+--- 
+
+<div align="center">
+  <img width="500em" src="./material/exibe-v1.gif">
+</div>
+
 ---
 
 ## 📌 Sobre o projeto
